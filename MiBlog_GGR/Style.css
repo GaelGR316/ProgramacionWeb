@@ -1,0 +1,138 @@
+body {
+    background-color: #f0f4f8; 
+    color: #222222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    color: #2c3e50;
+    padding: 10px 0;
+    border-bottom: 3px solid #2c3e50;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    color: #555;
+}
+
+.fecha {
+    color: #7f8c8d;
+    font-size: 0.85em;
+    font-style: italic;
+    display: block;
+    margin-top: 5px;
+}
+
+nav {
+    margin-bottom: 30px;
+    padding: 10px 0;
+}
+
+nav a {
+    color: #2980b9;
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+nav a:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 800px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.3em;
+    border-bottom: 1px solid #2c3e50;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+article {
+    margin-bottom: 30px;
+}
+
+article h3 {
+    color: #FF0000; /* Títulos en rojo */
+    margin-bottom: 5px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input[type="text"], 
+input[type="email"], 
+textarea {
+    width: 100%;
+    max-width: 500px;
+    border: none;
+    border-bottom: 2px solid #2c3e50; 
+    background-color: transparent;
+    padding: 8px 0;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus, 
+textarea:focus {
+    border-bottom-color: #e67e22;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+footer {
+    border-top: 1px solid #ccc;
+    margin-top: 60px;
+    padding: 20px 0;
+    font-size: 0.85em;
+    color: #7f8c8d;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
